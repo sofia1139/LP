@@ -1,0 +1,48 @@
+body{
+background: linear-gradient(pink, #ffd6e8);
+text-align:center;
+font-family:Arial;
+overflow:hidden;
+}
+
+.container{
+margin-top:60px;
+}
+
+img{
+width:120px;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+0%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0);}
+}
+
+/* Floating hearts */
+body::before{
+content:"💖 💕 💗 💘 💓";
+font-size:28px;
+position:absolute;
+width:100%;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+from{transform:translateY(100vh);}
+to{transform:translateY(-10vh);}
+}
+
+button{
+padding:12px 25px;
+margin:15px;
+font-size:18px;
+border:none;
+border-radius:25px;
+cursor:pointer;
+}
+
+#noBtn{
+position:absolute;
+}
